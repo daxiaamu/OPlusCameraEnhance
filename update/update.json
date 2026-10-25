@@ -1,6 +1,6 @@
 {
-  "policyRevision": 4,
-  "manifestSha256": "ca04078779d20e95f2a70303c4d6e61c064994ff83ff3a9eb09c14d55a60f220",
-  "manifestUrl": "https://raw.githubusercontent.com/daxiaamu/OPlusCameraEnhance/5298d3ed010630c5393e1f42204fc208ecd31643/update/manifests/stable-4-ca04078779d20e95f2a70303c4d6e61c064994ff83ff3a9eb09c14d55a60f220.json",
+  "policyRevision": 5,
+  "manifestSha256": "ae4180c72c5c5397bb3d6a721ebac2f9041c775fcd1a83219348c085a8d20957",
+  "manifestUrl": "https://raw.githubusercontent.com/daxiaamu/OPlusCameraEnhance/477b1149edef35221cabe02b833b20156b6c4535/update/manifests/stable-5-ae4180c72c5c5397bb3d6a721ebac2f9041c775fcd1a83219348c085a8d20957.json",
   "expiresAt": "2027-10-07T18:21:00.389359+00:00"
 }
