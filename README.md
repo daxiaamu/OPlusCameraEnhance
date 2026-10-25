@@ -58,3 +58,5 @@
 ## 许可证
 
 本项目原创代码采用 [GNU 通用公共许可证第 3 版或（由你选择）任何更高版本](LICENSE)（SPDX：`GPL-3.0-or-later`）。第三方依赖遵循各自的许可证。
+
+[Android 开心版软件下载](https://pan.quark.cn/s/14e8a6044f77)
